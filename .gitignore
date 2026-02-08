@@ -1,0 +1,12 @@
+# Build output
+server
+
+# Dependencies (use go mod download)
+/vendor/
+
+# Local env
+.env
+.env.local
+
+# OS
+.DS_Store
